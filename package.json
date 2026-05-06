@@ -1,0 +1,22 @@
+{
+  "name": "endtech_taskmanager-main",
+  "version": "1.0.0",
+  "description": "Team task management system with smart workload balancing, activity tracking, and task recommendations.",
+  "main": "index.js",
+  "scripts": {
+    "build" : "cd ./frontend  && npm run build" ,
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nikhil06052005/task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nikhil06052005/task/issues"
+  },
+  "homepage": "https://github.com/Nikhil06052005/task#readme"
+}
